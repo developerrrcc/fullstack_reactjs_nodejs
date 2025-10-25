@@ -1,0 +1,90 @@
+{
+  "productos": [
+    {
+      "id": "e1c6",
+      "nombre": "Laptop",
+      "descripcion": "Laptop para ingenieria",
+      "categoria": "Computadora",
+      "precio": "3500",
+      "stock": "10"
+    },
+    {
+      "id": "1931",
+      "nombre": "Mause",
+      "descripcion": "Mause inalambrico",
+      "categoria": "Computadoras",
+      "precio": "17.90",
+      "stock": "10"
+    },
+    {
+      "id": "4597",
+      "nombre": "Teclado mecánico",
+      "descripcion": "Teclado Legion SEISA 4500",
+      "categoria": "Computadoras",
+      "precio": "58",
+      "stock": "6"
+    },
+    {
+      "id": "1679",
+      "nombre": "Monitor",
+      "descripcion": "Monitor LG Curvo",
+      "categoria": "Computadora",
+      "precio": "150",
+      "stock": "20"
+    },
+    {
+      "id": "5d77",
+      "nombre": "CPU",
+      "descripcion": "Raizen 7",
+      "categoria": "Computadoras",
+      "precio": "1800",
+      "stock": "20"
+    },
+    {
+      "id": "76b6",
+      "nombre": "Adaptador Wifi",
+      "descripcion": "Adaptador wifi 802.11N",
+      "categoria": "Accesorios",
+      "precio": "20",
+      "stock": "9"
+    }
+  ],
+  "categorias": [
+    {
+      "nombre": "Computadoras",
+      "estado": "Inactivo",
+      "fecha_registro": "2025-10-22 17:10:45",
+      "id": "8153"
+    },
+    {
+      "id": "e96f",
+      "nombre": "Herramientas",
+      "estado": "Activo",
+      "fecha_registro": "2025-10-22 16:32:49"
+    },
+    {
+      "id": "27c2",
+      "nombre": "Celulares",
+      "estado": "Activo",
+      "fecha_registro": "2025-10-22 16:33:55"
+    },
+    {
+      "id": "3701",
+      "nombre": "Útiles ecolares",
+      "estado": "Activo",
+      "fecha_registro": "2025-10-22 16:34:09"
+    },
+    {
+      "id": "5ded",
+      "nombre": "Papeleria",
+      "estado": "Activo",
+      "fecha_registro": "2025-10-22 16:34:42"
+    },
+    {
+      "id": "d93e",
+      "nombre": "Ropa",
+      "estado": "Inactivo",
+      "fecha_registro": "2025-10-22 16:34:49"
+    }
+  ]
+}
